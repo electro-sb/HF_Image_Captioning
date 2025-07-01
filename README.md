@@ -1,3 +1,12 @@
+---
+title: Image Captioning with BLIP
+emoji: 🖼️
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
+---
 
 # Image Captioning with BLIP
 
